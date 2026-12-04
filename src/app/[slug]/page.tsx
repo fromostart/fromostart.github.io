@@ -22,12 +22,11 @@ function loadDynamicPageData(slug: string, locale?: string): DynamicPageLocaleDa
 
   if (pageConfig.type === 'text') {
     const textConfig = pageConfig as TextPageConfig;
-    const content = getMarkdownContent(textConfig.source, locale);
+    const content = textConfig.source ? getMarkdownContent(textConfig.source, locale) : '';
     return {
       type: 'text',
       config: textConfig,
       content,
-      live: slug === 'writing' && (!locale || locale === 'zh'),
     };
   }
 

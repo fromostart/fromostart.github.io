@@ -6,7 +6,8 @@ export interface BasePageConfig {
 
 export interface TextPageConfig extends BasePageConfig {
     type: 'text';
-    source: string;
+    source?: string;
+    embed_url?: string;
     cover?: string;
     cover_alt?: string;
     reserve_cover?: boolean;

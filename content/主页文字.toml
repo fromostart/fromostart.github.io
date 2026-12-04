@@ -341,11 +341,11 @@ organization = ""
 date = ""
 content = ""
 
-# 随笔：标题、正文、插图都在 content/随笔.md 编辑。
+# 中文随笔直接嵌入飞书公开文档。
 [writing]
 type = "text"
 title = "随笔"
-source = "随笔.md"
+embed_url = "https://my.feishu.cn/wiki/YNzewlToRiHNtyk8Oo2cHLAXnfD"
 
 # 时刻：原片放进 .private/moments，运行 npm run photos 生成公开的模糊副本。
 [moments]

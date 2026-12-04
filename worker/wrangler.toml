@@ -1,8 +1,0 @@
-name = "fromostart-writing"
-main = "writing.mjs"
-compatibility_date = "2026-12-04"
-workers_dev = true
-preview_urls = false
-
-# Configure FEISHU_DOCUMENT_ID for the single document to publish.
-# Supply FEISHU_APP_ID and FEISHU_APP_SECRET as Worker secrets.

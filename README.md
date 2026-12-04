@@ -9,4 +9,4 @@ npm ci
 npm run dev -- --hostname 127.0.0.1 --port 4174
 ```
 
-中文随笔从 `NEXT_PUBLIC_WRITING_API_URL` 读取飞书正文。运行 `npm run sync:writing` 更新本地后备副本，来源在 `.private/writing-source.txt`。
+中文随笔嵌入飞书公开文档，在飞书中编辑后刷新页面即可。文档链接在 `content/主页文字.toml` 的 `[writing].embed_url` 中配置。
