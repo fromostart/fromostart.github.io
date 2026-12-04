@@ -25,6 +25,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          NEXT_PUBLIC_WRITING_API_URL: ${{ vars.NEXT_PUBLIC_WRITING_API_URL }}
       - run: cp LICENSE THIRD-PARTY-NOTICES out/
       - uses: actions/upload-pages-artifact@v3
         with:

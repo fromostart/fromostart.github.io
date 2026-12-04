@@ -27,6 +27,7 @@ function loadDynamicPageData(slug: string, locale?: string): DynamicPageLocaleDa
       type: 'text',
       config: textConfig,
       content,
+      live: slug === 'writing' && (!locale || locale === 'zh'),
     };
   }
 

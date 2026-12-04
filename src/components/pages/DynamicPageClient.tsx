@@ -2,6 +2,7 @@
 
 import { useEffect } from 'react';
 import TextPage from '@/components/pages/TextPage';
+import LiveWritingPage from '@/components/pages/LiveWritingPage';
 import CardPage from '@/components/pages/CardPage';
 import MomentsPage from '@/components/pages/MomentsPage';
 import {
@@ -13,7 +14,7 @@ import {
 import { useLocaleStore } from '@/lib/stores/localeStore';
 
 export type DynamicPageLocaleData =
-  | { type: 'text'; config: TextPageConfig; content: string }
+  | { type: 'text'; config: TextPageConfig; content: string; live?: boolean }
   | { type: 'card'; config: CardPageConfig }
   | { type: 'gallery'; config: GalleryPageConfig; photos: MomentPhoto[] };
 
@@ -38,7 +39,9 @@ export default function DynamicPageClient({ dataByLocale, defaultLocale, siteTit
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       {pageData.type === 'text' && (
-        <TextPage config={pageData.config} content={pageData.content} />
+        pageData.live
+          ? <LiveWritingPage config={pageData.config} content={pageData.content} siteTitle={siteTitle} />
+          : <TextPage config={pageData.config} content={pageData.content} />
       )}
       {pageData.type === 'card' && (
         <CardPage config={pageData.config} />

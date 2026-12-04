@@ -7,6 +7,7 @@
     "build": "next build",
     "lint": "eslint src",
     "photos": "node scripts/prepare-moments.mjs",
+    "sync:writing": "node scripts/sync-writing.mjs",
     "prebuild": "npm run photos"
   },
   "dependencies": {

@@ -4,6 +4,7 @@
 /.cache/
 /.private/
 .env*
+.dev.vars*
 *.pem
 *.tsbuildinfo
 next-env.d.ts
