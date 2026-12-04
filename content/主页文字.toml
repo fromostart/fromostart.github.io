@@ -114,6 +114,7 @@ title = "研究与项目"
 
 [[projects.items]]
 title = "DebateForTruth"
+link = "https://www.debatefor.xyz"
 byline = "个人项目 / AI 辅助全栈开发"
 date = "持续开发"
 content = '''

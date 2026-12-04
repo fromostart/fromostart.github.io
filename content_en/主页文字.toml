@@ -56,7 +56,7 @@ I am a master’s student in Computer Science and Technology at Huazhong Univers
 
 I studied Computer Science and Technology at Wuhan University’s Hongyi Honor College and was recommended for postgraduate admission to HUST. In high school I took part in the Liaoning Young Talent Program in Physics. At university I competed in mathematical modeling, quantum programming, and the ASC Student Supercomputer Challenge. I also performed in our graduation play, *The Late Christopher Bean*. Five months of working on lines and rehearsing stage movements with the cast made it one of my most memorable undergraduate experiences.
 
-I’m an ENTJ. In a new team, I usually listen first, work through the problem and disagreements, then share my judgment and help move the work forward. At university, I learned to trust my own judgment. I started [DebateForTruth](/projects/) to make room for people who want to discuss ideas seriously, present evidence, and change their minds when the evidence changes.
+I’m an ENTJ. In a new team, I usually listen first, work through the problem and disagreements, then share my judgment and help move the work forward. At university, I learned to trust my own judgment. I started [DebateForTruth](https://www.debatefor.xyz) to make room for people who want to discuss ideas seriously, present evidence, and change their minds when the evidence changes.
 '''
 
 [about.profile]
@@ -85,6 +85,7 @@ title = "Research & Projects"
 
 [[projects.items]]
 title = "DebateForTruth"
+link = "https://www.debatefor.xyz"
 byline = "Personal Project / AI-Assisted Full-Stack Development"
 date = "In Development"
 content = '''

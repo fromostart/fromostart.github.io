@@ -32,7 +32,11 @@ export default function SelectedProjects({ items, title }: { items: CardItem[]; 
             transition={{ duration: 0.4, delay: 0.1 * index }}
             className="bg-neutral-50 dark:bg-neutral-800 p-4 rounded-lg shadow-sm border border-neutral-200 dark:border-[rgba(148,163,184,0.24)] hover:shadow-lg transition-all duration-200 hover:scale-[1.02]"
           >
-            <h3 className="font-semibold text-primary mb-2 leading-tight">{item.title}</h3>
+            <h3 className="font-semibold text-primary mb-2 leading-tight">
+              {item.link
+                ? <a href={item.link} target="_blank" rel="noopener noreferrer" className="hover:text-accent focus-visible:underline">{item.title}</a>
+                : item.title}
+            </h3>
             <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-1">
               <span className="font-semibold text-accent">{item.byline || item.date}</span>
             </p>
